@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalani Dodantenna — Actress &amp; Art Therapist</title>
+  <meta name="description" content="The studio of Kalani Dodantenna: Sri Lankan actress, artist and art therapist. Thaala, Sahodaraya and more.">
+  <meta property="og:title" content="Kalani Dodantenna — The Studio">
+  <meta property="og:description" content="Actress. Artist. Art therapist. Pick up a brush and meet her.">
+  <meta property="og:image" content="https://kalani-dodantenna-portfolio.vercel.app/assets/img/saree.jpg">
+  <meta name="theme-color" content="#f5efe4">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}#veil{display:none}</style></noscript>
+</head>
+<body class="loading">
+
+  <!-- loading screen -->
+  <div id="loader" aria-hidden="true">
+    <svg class="palette" viewBox="0 0 220 180">
+      <path class="board" d="M112 8C52 6 8 44 8 92c0 46 42 80 92 80 22 0 26-14 20-26-7-15 3-28 22-26 34 4 70-8 70-44C212 36 170 10 112 8Z"/>
+      <circle class="hole" cx="166" cy="92" r="13"/>
+      <circle class="blob b1" cx="52" cy="104" r="17"/>
+      <circle class="blob b2" cx="56" cy="62" r="15"/>
+      <circle class="blob b3" cx="96" cy="40" r="17"/>
+      <circle class="blob b4" cx="140" cy="46" r="14"/>
+      <circle class="blob b5" cx="80" cy="136" r="14"/>
+    </svg>
+    <p class="load-name">Kalani Dodantenna</p>
+    <p class="load-note"><span id="loadWord">Squeezing the paint</span> · <span id="loadPct">0</span>%</p>
+    <div class="load-stroke"><i id="loadBar"></i></div>
+  </div>
+
+  <header class="top">
+    <a class="brand" href="#home">Kalani<span>.</span></a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#sides">About</a>
+      <a href="#works">Exhibition</a>
+      <a href="#awards">Awards</a>
+      <a href="#paint">Paint</a>
+      <a href="#sketchbook">Sketchbook</a>
+      <a href="#talks">Talks</a>
+      <a href="#hello">Say hello</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section id="home" class="hero">
+      <div class="splash s1"></div><div class="splash s2"></div><div class="splash s3"></div>
+      <div class="hero-text">
+        <p class="hand">Welcome to the studio of</p>
+        <h1><span>Kalani</span><span>Dodantenna</span></h1>
+        <p class="roles"><b>Actress</b><i></i><b>Artist</b><i></i><b>Art therapist</b></p>
+        <p class="lead">From award winning television to the big screen, and from the set to the art room. Pick up the brush and paint her into the picture.</p>
+        <div class="cta">
+          <a class="btn" href="#works">Walk the exhibition</a>
+          <a class="btn ghost" href="#paint">Paint something</a>
+        </div>
+      </div>
+
+      <div class="easel">
+        <div class="frame">
+          <div class="canvas-wrap" id="heroCanvas">
+            <img src="assets/img/saree.jpg" alt="Kalani Dodantenna smiling in a rust red saree">
+            <canvas id="veil" aria-hidden="true"></canvas>
+            <p class="veil-hint" id="veilHint">Brush here ✎</p>
+          </div>
+        </div>
+        <div class="legs" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="easel-tools">
+          <div class="meter"><i id="veilMeter"></i></div>
+          <button id="veilBtn" class="link-btn">Reveal all</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="ribbon" aria-hidden="true"><div class="ribbon-run" id="ribbon">
+      <span>Thaala</span><em>✺</em><span>Sahodaraya</span><em>✺</em><span>Amuthu Dosthara</span><em>✺</em><span>Jeewithaye Ek Dawasak</span><em>✺</em><span>Koombiyo</span><em>✺</em><span>CineMa</span><em>✺</em>
+    </div></div>
+
+    <!-- two sides -->
+    <section id="sides" class="sides wrap">
+      <h2 class="title reveal">One person, <em>two palettes</em></h2>
+      <p class="sub reveal">Tap a colour to change the picture.</p>
+      <div class="sides-grid reveal">
+        <div class="side-tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-side="actress" class="dab d-actress"><span>The actress</span></button>
+          <button role="tab" aria-selected="false" data-side="therapist" class="dab d-therapist"><span>The art therapist</span></button>
+        </div>
+        <div class="side-photo">
+          <img id="sideImg" src="assets/img/thaala-still.jpg" alt="Still from the Thaala trailer">
+        </div>
+        <div class="side-copy" data-panel="actress">
+          <h3>In front of the camera</h3>
+          <p>Her performance in the 2017 teledrama <strong>Sahodaraya</strong> brought her three acting awards. In 2019 she took a lead in <strong>Thaala</strong>, a musical drama for the cinema, opposite Hemal Ranasinghe.</p>
+          <p>Her screen work also includes Koombiyo, Jeewithaye Ek Dawasak and Amuthu Dosthara.</p>
+        </div>
+        <div class="side-copy" data-panel="therapist" hidden>
+          <h3>In the art room</h3>
+          <p>Kalani describes herself simply: <strong>“Artist | Art therapist.”</strong> It is the part of her work where colour is not for an audience, but a way for people to say what words can't.</p>
+          <p>She also lists herself as a lecturer at the Institute of Technology, University of Moratuwa.</p>
+        </div>
+      </div>
+      <ul class="stats reveal">
+        <li><b data-count="3">0</b><span>awards for Sahodaraya</span></li>
+        <li><b data-count="6">0</b><span>screen titles on show</span></li>
+        <li><b data-count="101" data-suffix="K">0</b><span>followers on Facebook</span></li>
+        <li><b data-count="35" data-suffix="K">0</b><span>followers on Instagram</span></li>
+      </ul>
+    </section>
+
+    <!-- exhibition -->
+    <section id="works" class="works">
+      <div class="wrap">
+        <h2 class="title reveal">The <em>exhibition</em></h2>
+        <p class="sub reveal">Six works hanging on the wall. Step up to one to read its card.</p>
+        <div class="wall" id="wall"></div>
+      </div>
+    </section>
+
+    <!-- awards -->
+    <section id="awards" class="awards wrap">
+      <h2 class="title reveal">Three ribbons, <em>one role</em></h2>
+      <p class="sub reveal">All for her performance in Sahodaraya. Give a ribbon a tap.</p>
+      <div class="rosettes">
+        <button class="rosette reveal" style="--c:#c4472b">
+          <span class="medal"><b>Best<br>Actress</b></span><span class="tails"><i></i><i></i></span>
+          <span class="award-name">Sri Lankan Television State Awards</span><small>14th ceremony</small>
+        </button>
+        <button class="rosette reveal" style="--c:#2d4fc4">
+          <span class="medal"><b>Best<br>Actress</b></span><span class="tails"><i></i><i></i></span>
+          <span class="award-name">SIGNIS Awards</span><small>42nd ceremony</small>
+        </button>
+        <button class="rosette reveal" style="--c:#d6900c">
+          <span class="medal"><b>Best<br>Upcoming<br>Actress</b></span><span class="tails"><i></i><i></i></span>
+          <span class="award-name">Sumathi Awards</span><small>Teledrama · 2019</small>
+        </button>
+      </div>
+      <p class="hand aside reveal">At that same State Awards, her husband Thumindu Dodantenna won Best Actor for Koombiyo.</p>
+    </section>
+
+    <!-- free painting -->
+    <section id="paint" class="paint">
+      <div class="wrap">
+        <h2 class="title reveal">Your turn. <em>How do you feel today?</em></h2>
+        <p class="sub reveal">No rules and no wrong colours. Nothing you paint leaves your screen.</p>
+        <div class="studio reveal">
+          <div class="tools">
+            <div class="swatches" id="swatches" role="radiogroup" aria-label="Paint colour"></div>
+            <label class="size">Brush <input id="brushSize" type="range" min="4" max="60" value="22"></label>
+            <button id="clearBtn" class="btn small ghost">Fresh canvas</button>
+            <button id="saveBtn" class="btn small">Keep my painting</button>
+          </div>
+          <div class="pad">
+            <canvas id="pad" aria-label="Painting canvas"></canvas>
+            <p class="pad-hint" id="padHint">Start anywhere…</p>
+          </div>
+          <p class="mood hand" id="mood">Choose a colour that matches your day.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- sketchbook -->
+    <section id="sketchbook" class="sketch wrap">
+      <h2 class="title reveal">The <em>sketchbook</em></h2>
+      <p class="sub reveal">Turn the pages, or pick a picture from the strip.</p>
+      <div class="book-row reveal">
+        <button class="turn" id="prevPage" aria-label="Previous page">‹</button>
+        <div class="book" id="book"></div>
+        <button class="turn" id="nextPage" aria-label="Next page">›</button>
+      </div>
+      <p class="page-no hand" id="pageNo"></p>
+      <div class="strip reveal" id="strip"></div>
+    </section>
+
+    <!-- talks -->
+    <section id="talks" class="talks wrap">
+      <h2 class="title reveal">In <em>conversation</em></h2>
+      <div class="talk-grid">
+        <article class="talk reveal">
+          <button class="screen" data-video="XRUo6DCVJUY" aria-label="Play the Obai Mamai talk">
+            <img src="assets/img/talk-stage.jpg" alt="Kalani speaking on a panel" loading="lazy"><span class="play">▶</span>
+          </button>
+          <h3>On art, as a therapist</h3><p>Obai Mamai · 2026</p>
+        </article>
+        <article class="talk reveal">
+          <button class="screen" data-video="7qBBs0HGpxk" aria-label="Play the Divaina Online interview">
+            <img src="assets/img/talk-garden.jpg" alt="Thumindu and Kalani Dodantenna in a garden interview" loading="lazy"><span class="play">▶</span>
+          </button>
+          <h3>Thumindu &amp; Kalani, together</h3><p>Divaina Online</p>
+        </article>
+        <article class="talk reveal">
+          <button class="screen" data-video="J6Xkd9vw7Iw" aria-label="Play the Thaala trailer">
+            <img src="assets/img/thaala-title.jpg" alt="Thaala official trailer artwork" loading="lazy"><span class="play">▶</span>
+          </button>
+          <h3>Thaala, the trailer</h3><p>M Entertainments · 2019</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="hello" class="hello">
+      <p class="hand">The studio door is open</p>
+      <h2>Come say <em>hello</em></h2>
+      <div class="tubes">
+        <a class="tube" style="--c:#d94f7a" href="https://www.instagram.com/kalani.dodantanna/" target="_blank" rel="noopener"><b>Instagram</b><small>@kalani.dodantanna</small></a>
+        <a class="tube" style="--c:#2d4fc4" href="https://www.facebook.com/kalani.wilson/" target="_blank" rel="noopener"><b>Facebook</b><small>Kalani Dodantenna</small></a>
+        <a class="tube" style="--c:#d6900c" href="https://www.imdb.com/name/nm9455290/" target="_blank" rel="noopener"><b>IMDb</b><small>Filmography</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Kalani Dodantenna · The Studio</p>
+    <p>Concept site by SYNCODE. Photos and stills belong to their owners.</p>
+  </footer>
+
+  <!-- artwork card -->
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal-box">
+      <button class="close" data-close aria-label="Close">×</button>
+      <div class="modal-media" id="mMedia"></div>
+      <div class="modal-text">
+        <p class="hand" id="mKind"></p>
+        <h3 id="mTitle"></h3>
+        <p id="mText"></p>
+        <button class="btn small" id="mPlay">▶ Watch the trailer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- photo viewer -->
+  <div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="close" data-close aria-label="Close">×</button>
+    <button class="turn" id="vPrev" aria-label="Previous photo">‹</button>
+    <figure><img id="vImg" src="" alt=""><figcaption id="vCap" class="hand"></figcaption></figure>
+    <button class="turn" id="vNext" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

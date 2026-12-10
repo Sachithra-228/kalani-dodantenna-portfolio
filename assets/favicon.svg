@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#2b2640"/>
+  <!-- a K painted in three brush strokes -->
+  <g fill="none" stroke-linecap="round" stroke-width="10">
+    <path d="M18 14C17 26 18 38 17 50" stroke="#fff6e6"/>
+    <path d="M45 14C39 22 31 28 23 32" stroke="#ffb52e"/>
+    <path d="M29 33C36 38 42 44 46 49" stroke="#ef5a3c"/>
+  </g>
+  <circle cx="52" cy="31" r="5" fill="#ec5f8d"/>
+</svg>
