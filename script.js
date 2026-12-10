@@ -1,3 +1,5 @@
+// The Studio: portfolio site for Kalani Dodantenna, built by SYNCODE.
+// Plain JavaScript, no build step. Each section below runs on its own part of index.html.
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
